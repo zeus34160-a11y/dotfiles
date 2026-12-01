@@ -23,4 +23,4 @@ git pull --rebase origin "$BRANCH"
 echo "⬆️ Pushing to GitHub..."
 git push origin "$BRANCH"
 
-echo "✅ "Successfully pushed!"
+echo "✅ "Successfully pushed"
